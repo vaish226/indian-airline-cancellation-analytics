@@ -1,0 +1,550 @@
+year,airlines,month,cancellations,month_number,month_year,period,comparable_month
+2017,Air Asia,january,17.0,1,2017-01-01,Pre-COVID,True
+2017,Go First,january,88.0,1,2017-01-01,Pre-COVID,True
+2017,Indigo,january,247.0,1,2017-01-01,Pre-COVID,True
+2017,Jetlite,january,17.0,1,2017-01-01,Pre-COVID,True
+2017,Spice Jet,january,74.0,1,2017-01-01,Pre-COVID,True
+2017,Jet Airways,january,81.0,1,2017-01-01,Pre-COVID,True
+2017,Vistara,january,26.0,1,2017-01-01,Pre-COVID,True
+2017,Air India,january,175.0,1,2017-01-01,Pre-COVID,True
+2018,Air India,january,190.0,1,2018-01-01,Pre-COVID,True
+2018,Air Asia,january,6.0,1,2018-01-01,Pre-COVID,True
+2018,Go First,january,33.0,1,2018-01-01,Pre-COVID,True
+2018,Indigo,january,556.0,1,2018-01-01,Pre-COVID,True
+2018,Jet Airways,january,105.0,1,2018-01-01,Pre-COVID,True
+2018,Jetlite,january,27.0,1,2018-01-01,Pre-COVID,True
+2018,Spice Jet,january,62.0,1,2018-01-01,Pre-COVID,True
+2018,Vistara,january,15.0,1,2018-01-01,Pre-COVID,True
+2019,Air India,january,322.0,1,2019-01-01,Pre-COVID,True
+2019,Air Asia,january,5.0,1,2019-01-01,Pre-COVID,True
+2019,Go First,january,55.0,1,2019-01-01,Pre-COVID,True
+2019,Indigo,january,922.0,1,2019-01-01,Pre-COVID,True
+2019,Jet Airways,january,179.0,1,2019-01-01,Pre-COVID,True
+2019,Jetlite,january,20.0,1,2019-01-01,Pre-COVID,True
+2019,Spice Jet,january,109.0,1,2019-01-01,Pre-COVID,True
+2019,Vistara,january,20.0,1,2019-01-01,Pre-COVID,True
+2020,Air Asia,january,30.0,1,2020-01-01,COVID,True
+2020,Air India,january,504.0,1,2020-01-01,COVID,True
+2020,Go First,january,116.0,1,2020-01-01,COVID,True
+2020,Indigo,january,435.0,1,2020-01-01,COVID,True
+2020,Spice Jet,january,192.0,1,2020-01-01,COVID,True
+2020,Vistara,january,32.0,1,2020-01-01,COVID,True
+2021,Air Asia,january,8.0,1,2021-01-01,COVID,True
+2021,Air India,january,196.0,1,2021-01-01,COVID,True
+2021,Go First,january,86.0,1,2021-01-01,COVID,True
+2021,Indigo,january,471.0,1,2021-01-01,COVID,True
+2021,Spice Jet,january,216.0,1,2021-01-01,COVID,True
+2021,Vistara,january,89.0,1,2021-01-01,COVID,True
+2022,Air Asia,january,26.0,1,2022-01-01,Post-COVID,True
+2022,Air India,january,107.0,1,2022-01-01,Post-COVID,True
+2022,Alliance Air,january,99.0,1,2022-01-01,Post-COVID,True
+2022,Go First,january,2.0,1,2022-01-01,Post-COVID,True
+2022,Indigo,january,535.0,1,2022-01-01,Post-COVID,True
+2022,Spice Jet,january,142.0,1,2022-01-01,Post-COVID,True
+2022,Vistara,january,106.0,1,2022-01-01,Post-COVID,True
+2023,Air Asia,january,20.0,1,2023-01-01,Post-COVID,True
+2023,Air India,january,38.0,1,2023-01-01,Post-COVID,True
+2023,Akasa Air,january,2.0,1,2023-01-01,Post-COVID,True
+2023,Alliance Air,january,73.0,1,2023-01-01,Post-COVID,True
+2023,Go First,january,3.0,1,2023-01-01,Post-COVID,True
+2023,Indigo,january,1025.0,1,2023-01-01,Post-COVID,True
+2023,Spice Jet,january,47.0,1,2023-01-01,Post-COVID,True
+2023,Vistara,january,46.0,1,2023-01-01,Post-COVID,True
+2017,Air Asia,february,0.0,2,2017-02-01,Pre-COVID,True
+2017,Go First,february,23.0,2,2017-02-01,Pre-COVID,True
+2017,Indigo,february,61.0,2,2017-02-01,Pre-COVID,True
+2017,Jetlite,february,15.0,2,2017-02-01,Pre-COVID,True
+2017,Spice Jet,february,34.0,2,2017-02-01,Pre-COVID,True
+2017,Jet Airways,february,13.0,2,2017-02-01,Pre-COVID,True
+2017,Vistara,february,2.0,2,2017-02-01,Pre-COVID,True
+2017,Air India,february,35.0,2,2017-02-01,Pre-COVID,True
+2018,Air India,february,85.0,2,2018-02-01,Pre-COVID,True
+2018,Air Asia,february,4.0,2,2018-02-01,Pre-COVID,True
+2018,Go First,february,66.0,2,2018-02-01,Pre-COVID,True
+2018,Indigo,february,365.0,2,2018-02-01,Pre-COVID,True
+2018,Jet Airways,february,13.0,2,2018-02-01,Pre-COVID,True
+2018,Jetlite,february,17.0,2,2018-02-01,Pre-COVID,True
+2018,Spice Jet,february,21.0,2,2018-02-01,Pre-COVID,True
+2018,Vistara,february,4.0,2,2018-02-01,Pre-COVID,True
+2019,Air India,february,248.0,2,2019-02-01,Pre-COVID,True
+2019,Air Asia,february,89.0,2,2019-02-01,Pre-COVID,True
+2019,Go First,february,37.0,2,2019-02-01,Pre-COVID,True
+2019,Indigo,february,645.0,2,2019-02-01,Pre-COVID,True
+2019,Jet Airways,february,197.0,2,2019-02-01,Pre-COVID,True
+2019,Jetlite,february,0.0,2,2019-02-01,Pre-COVID,True
+2019,Spice Jet,february,125.0,2,2019-02-01,Pre-COVID,True
+2019,Vistara,february,26.0,2,2019-02-01,Pre-COVID,True
+2020,Air Asia,february,8.0,2,2020-02-01,COVID,True
+2020,Air India,february,237.0,2,2020-02-01,COVID,True
+2020,Go First,february,12.0,2,2020-02-01,COVID,True
+2020,Indigo,february,75.0,2,2020-02-01,COVID,True
+2020,Spice Jet,february,74.0,2,2020-02-01,COVID,True
+2020,Vistara,february,24.0,2,2020-02-01,COVID,True
+2021,Air Asia,february,15.0,2,2021-02-01,COVID,True
+2021,Air India,february,100.0,2,2021-02-01,COVID,True
+2021,Go First,february,9.0,2,2021-02-01,COVID,True
+2021,Indigo,february,145.0,2,2021-02-01,COVID,True
+2021,Spice Jet,february,87.0,2,2021-02-01,COVID,True
+2021,Vistara,february,17.0,2,2021-02-01,COVID,True
+2022,Air Asia,february,8.0,2,2022-02-01,Post-COVID,True
+2022,Air India,february,26.0,2,2022-02-01,Post-COVID,True
+2022,Alliance Air,february,33.0,2,2022-02-01,Post-COVID,True
+2022,Go First,february,0.0,2,2022-02-01,Post-COVID,True
+2022,Indigo,february,59.0,2,2022-02-01,Post-COVID,True
+2022,Spice Jet,february,41.0,2,2022-02-01,Post-COVID,True
+2022,Vistara,february,61.0,2,2022-02-01,Post-COVID,True
+2023,Air Asia,february,0.0,2,2023-02-01,Post-COVID,True
+2023,Air India,february,7.0,2,2023-02-01,Post-COVID,True
+2023,Akasa Air,february,1.0,2,2023-02-01,Post-COVID,True
+2023,Alliance Air,february,45.0,2,2023-02-01,Post-COVID,True
+2023,Go First,february,2.0,2,2023-02-01,Post-COVID,True
+2023,Indigo,february,87.0,2,2023-02-01,Post-COVID,True
+2023,Spice Jet,february,34.0,2,2023-02-01,Post-COVID,True
+2023,Vistara,february,7.0,2,2023-02-01,Post-COVID,True
+2017,Air Asia,march,6.0,3,2017-03-01,Pre-COVID,True
+2017,Go First,march,9.0,3,2017-03-01,Pre-COVID,True
+2017,Indigo,march,69.0,3,2017-03-01,Pre-COVID,True
+2017,Jetlite,march,4.0,3,2017-03-01,Pre-COVID,True
+2017,Spice Jet,march,28.0,3,2017-03-01,Pre-COVID,True
+2017,Jet Airways,march,12.0,3,2017-03-01,Pre-COVID,True
+2017,Vistara,march,3.0,3,2017-03-01,Pre-COVID,True
+2017,Air India,march,92.0,3,2017-03-01,Pre-COVID,True
+2018,Air India,march,101.0,3,2018-03-01,Pre-COVID,True
+2018,Air Asia,march,2.0,3,2018-03-01,Pre-COVID,True
+2018,Go First,march,50.0,3,2018-03-01,Pre-COVID,True
+2018,Indigo,march,658.0,3,2018-03-01,Pre-COVID,True
+2018,Jet Airways,march,46.0,3,2018-03-01,Pre-COVID,True
+2018,Jetlite,march,34.0,3,2018-03-01,Pre-COVID,True
+2018,Spice Jet,march,39.0,3,2018-03-01,Pre-COVID,True
+2018,Vistara,march,0.0,3,2018-03-01,Pre-COVID,True
+2019,Air India,march,298.0,3,2019-03-01,Pre-COVID,True
+2019,Air Asia,march,28.0,3,2019-03-01,Pre-COVID,True
+2019,Go First,march,3.0,3,2019-03-01,Pre-COVID,True
+2019,Indigo,march,66.0,3,2019-03-01,Pre-COVID,True
+2019,Jet Airways,march,105.0,3,2019-03-01,Pre-COVID,True
+2019,Jetlite,march,77.0,3,2019-03-01,Pre-COVID,True
+2019,Spice Jet,march,115.0,3,2019-03-01,Pre-COVID,True
+2019,Vistara,march,3.0,3,2019-03-01,Pre-COVID,True
+2020,Air Asia,march,206.0,3,2020-03-01,COVID,True
+2020,Air India,march,1344.0,3,2020-03-01,COVID,True
+2020,Go First,march,882.0,3,2020-03-01,COVID,True
+2020,Indigo,march,1588.0,3,2020-03-01,COVID,True
+2020,Spice Jet,march,48.0,3,2020-03-01,COVID,True
+2020,Vistara,march,520.0,3,2020-03-01,COVID,True
+2021,Air Asia,march,4.0,3,2021-03-01,COVID,True
+2021,Air India,march,260.0,3,2021-03-01,COVID,True
+2021,Go First,march,3.0,3,2021-03-01,COVID,True
+2021,Indigo,march,320.0,3,2021-03-01,COVID,True
+2021,Spice Jet,march,27.0,3,2021-03-01,COVID,True
+2021,Vistara,march,47.0,3,2021-03-01,COVID,True
+2022,Air Asia,march,25.0,3,2022-03-01,Post-COVID,True
+2022,Air India,march,5.0,3,2022-03-01,Post-COVID,True
+2022,Alliance Air,march,19.0,3,2022-03-01,Post-COVID,True
+2022,Go First,march,7.0,3,2022-03-01,Post-COVID,True
+2022,Indigo,march,136.0,3,2022-03-01,Post-COVID,True
+2022,Spice Jet,march,31.0,3,2022-03-01,Post-COVID,True
+2022,Vistara,march,16.0,3,2022-03-01,Post-COVID,True
+2023,Air Asia,march,2.0,3,2023-03-01,Post-COVID,True
+2023,Air India,march,17.0,3,2023-03-01,Post-COVID,True
+2023,Akasa Air,march,0.0,3,2023-03-01,Post-COVID,True
+2023,Alliance Air,march,43.0,3,2023-03-01,Post-COVID,True
+2023,Go First,march,2.0,3,2023-03-01,Post-COVID,True
+2023,Indigo,march,148.0,3,2023-03-01,Post-COVID,True
+2023,Spice Jet,march,13.0,3,2023-03-01,Post-COVID,True
+2023,Vistara,march,7.0,3,2023-03-01,Post-COVID,True
+2017,Air Asia,april,8.0,4,2017-04-01,Pre-COVID,False
+2017,Go First,april,32.0,4,2017-04-01,Pre-COVID,False
+2017,Indigo,april,50.0,4,2017-04-01,Pre-COVID,False
+2017,Jetlite,april,9.0,4,2017-04-01,Pre-COVID,False
+2017,Spice Jet,april,35.0,4,2017-04-01,Pre-COVID,False
+2017,Jet Airways,april,53.0,4,2017-04-01,Pre-COVID,False
+2017,Vistara,april,8.0,4,2017-04-01,Pre-COVID,False
+2017,Air India,april,60.0,4,2017-04-01,Pre-COVID,False
+2018,Air India,april,117.0,4,2018-04-01,Pre-COVID,False
+2018,Air Asia,april,8.0,4,2018-04-01,Pre-COVID,False
+2018,Go First,april,8.0,4,2018-04-01,Pre-COVID,False
+2018,Indigo,april,128.0,4,2018-04-01,Pre-COVID,False
+2018,Jet Airways,april,9.0,4,2018-04-01,Pre-COVID,False
+2018,Jetlite,april,0.0,4,2018-04-01,Pre-COVID,False
+2018,Spice Jet,april,56.0,4,2018-04-01,Pre-COVID,False
+2018,Vistara,april,0.0,4,2018-04-01,Pre-COVID,False
+2019,Air India,april,130.0,4,2019-04-01,Pre-COVID,False
+2019,Air Asia,april,0.0,4,2019-04-01,Pre-COVID,False
+2019,Go First,april,2.0,4,2019-04-01,Pre-COVID,False
+2019,Indigo,april,43.0,4,2019-04-01,Pre-COVID,False
+2019,Jet Airways,april,229.0,4,2019-04-01,Pre-COVID,False
+2019,Jetlite,april,72.0,4,2019-04-01,Pre-COVID,False
+2019,Spice Jet,april,84.0,4,2019-04-01,Pre-COVID,False
+2019,Vistara,april,13.0,4,2019-04-01,Pre-COVID,False
+2021,Air Asia,april,38.0,4,2021-04-01,COVID,False
+2021,Air India,april,549.0,4,2021-04-01,COVID,False
+2021,Go First,april,4.0,4,2021-04-01,COVID,False
+2021,Indigo,april,748.0,4,2021-04-01,COVID,False
+2021,Spice Jet,april,30.0,4,2021-04-01,COVID,False
+2021,Vistara,april,138.0,4,2021-04-01,COVID,False
+2022,Air Asia,april,0.0,4,2022-04-01,Post-COVID,False
+2022,Air India,april,3.0,4,2022-04-01,Post-COVID,False
+2022,Alliance Air,april,0.0,4,2022-04-01,Post-COVID,False
+2022,Go First,april,1.0,4,2022-04-01,Post-COVID,False
+2022,Indigo,april,41.0,4,2022-04-01,Post-COVID,False
+2022,Spice Jet,april,20.0,4,2022-04-01,Post-COVID,False
+2022,Vistara,april,1.0,4,2022-04-01,Post-COVID,False
+2023,Air Asia,april,0.0,4,2023-04-01,Post-COVID,False
+2023,Air India,april,1.0,4,2023-04-01,Post-COVID,False
+2023,Akasa Air,april,0.0,4,2023-04-01,Post-COVID,False
+2023,Alliance Air,april,277.0,4,2023-04-01,Post-COVID,False
+2023,Go First,april,4.0,4,2023-04-01,Post-COVID,False
+2023,Indigo,april,81.0,4,2023-04-01,Post-COVID,False
+2023,Spice Jet,april,29.0,4,2023-04-01,Post-COVID,False
+2023,Vistara,april,3.0,4,2023-04-01,Post-COVID,False
+2017,Air Asia,may,4.0,5,2017-05-01,Pre-COVID,True
+2017,Go First,may,20.0,5,2017-05-01,Pre-COVID,True
+2017,Indigo,may,38.0,5,2017-05-01,Pre-COVID,True
+2017,Jetlite,may,10.0,5,2017-05-01,Pre-COVID,True
+2017,Spice Jet,may,38.0,5,2017-05-01,Pre-COVID,True
+2017,Jet Airways,may,38.0,5,2017-05-01,Pre-COVID,True
+2017,Vistara,may,0.0,5,2017-05-01,Pre-COVID,True
+2017,Air India,may,34.0,5,2017-05-01,Pre-COVID,True
+2018,Air India,may,130.0,5,2018-05-01,Pre-COVID,True
+2018,Air Asia,may,0.0,5,2018-05-01,Pre-COVID,True
+2018,Go First,may,47.0,5,2018-05-01,Pre-COVID,True
+2018,Indigo,may,117.0,5,2018-05-01,Pre-COVID,True
+2018,Jet Airways,may,68.0,5,2018-05-01,Pre-COVID,True
+2018,Jetlite,may,12.0,5,2018-05-01,Pre-COVID,True
+2018,Spice Jet,may,47.0,5,2018-05-01,Pre-COVID,True
+2018,Vistara,may,18.0,5,2018-05-01,Pre-COVID,True
+2019,Air India,may,111.0,5,2019-05-01,Pre-COVID,True
+2019,Air Asia,may,18.0,5,2019-05-01,Pre-COVID,True
+2019,Go First,may,27.0,5,2019-05-01,Pre-COVID,True
+2019,Indigo,may,383.0,5,2019-05-01,Pre-COVID,True
+2019,Spice Jet,may,65.0,5,2019-05-01,Pre-COVID,True
+2019,Vistara,may,25.0,5,2019-05-01,Pre-COVID,True
+2020,Air Asia,may,0.0,5,2020-05-01,COVID,True
+2020,Air India,may,114.0,5,2020-05-01,COVID,True
+2020,Go First,may,0.0,5,2020-05-01,COVID,True
+2020,Indigo,may,19.0,5,2020-05-01,COVID,True
+2020,Spice Jet,may,0.0,5,2020-05-01,COVID,True
+2020,Vistara,may,0.0,5,2020-05-01,COVID,True
+2021,Air Asia,may,32.0,5,2021-05-01,COVID,True
+2021,Air India,may,1368.0,5,2021-05-01,COVID,True
+2021,Go First,may,2.0,5,2021-05-01,COVID,True
+2021,Indigo,may,513.0,5,2021-05-01,COVID,True
+2021,Spice Jet,may,39.0,5,2021-05-01,COVID,True
+2021,Vistara,may,150.0,5,2021-05-01,COVID,True
+2022,Air Asia,may,30.0,5,2022-05-01,Post-COVID,True
+2022,Air India,may,17.0,5,2022-05-01,Post-COVID,True
+2022,Alliance Air,may,33.0,5,2022-05-01,Post-COVID,True
+2022,Go First,may,6.0,5,2022-05-01,Post-COVID,True
+2022,Indigo,may,607.0,5,2022-05-01,Post-COVID,True
+2022,Spice Jet,may,119.0,5,2022-05-01,Post-COVID,True
+2022,Vistara,may,23.0,5,2022-05-01,Post-COVID,True
+2023,Air Asia,may,2.0,5,2023-05-01,Post-COVID,True
+2023,Air India,may,13.0,5,2023-05-01,Post-COVID,True
+2023,Akasa Air,may,0.0,5,2023-05-01,Post-COVID,True
+2023,Alliance Air,may,75.0,5,2023-05-01,Post-COVID,True
+2023,Go First,may,4.0,5,2023-05-01,Post-COVID,True
+2023,Indigo,may,160.0,5,2023-05-01,Post-COVID,True
+2023,Spice Jet,may,26.0,5,2023-05-01,Post-COVID,True
+2023,Vistara,may,4.0,5,2023-05-01,Post-COVID,True
+2017,Air Asia,june,2.0,6,2017-06-01,Pre-COVID,True
+2017,Go First,june,14.0,6,2017-06-01,Pre-COVID,True
+2017,Indigo,june,890.0,6,2017-06-01,Pre-COVID,True
+2017,Jetlite,june,2.0,6,2017-06-01,Pre-COVID,True
+2017,Spice Jet,june,27.0,6,2017-06-01,Pre-COVID,True
+2017,Jet Airways,june,20.0,6,2017-06-01,Pre-COVID,True
+2017,Vistara,june,0.0,6,2017-06-01,Pre-COVID,True
+2017,Air India,june,150.0,6,2017-06-01,Pre-COVID,True
+2018,Air India,june,299.0,6,2018-06-01,Pre-COVID,True
+2018,Air Asia,june,12.0,6,2018-06-01,Pre-COVID,True
+2018,Go First,june,61.0,6,2018-06-01,Pre-COVID,True
+2018,Indigo,june,65.0,6,2018-06-01,Pre-COVID,True
+2018,Jet Airways,june,88.0,6,2018-06-01,Pre-COVID,True
+2018,Jetlite,june,2.0,6,2018-06-01,Pre-COVID,True
+2018,Spice Jet,june,49.0,6,2018-06-01,Pre-COVID,True
+2018,Vistara,june,20.0,6,2018-06-01,Pre-COVID,True
+2019,Air India,june,91.0,6,2019-06-01,Pre-COVID,True
+2019,Air Asia,june,114.0,6,2019-06-01,Pre-COVID,True
+2019,Go First,june,17.0,6,2019-06-01,Pre-COVID,True
+2019,Indigo,june,39.0,6,2019-06-01,Pre-COVID,True
+2019,Spice Jet,june,88.0,6,2019-06-01,Pre-COVID,True
+2019,Vistara,june,54.0,6,2019-06-01,Pre-COVID,True
+2020,Air Asia,june,0.0,6,2020-06-01,COVID,True
+2020,Air India,june,197.0,6,2020-06-01,COVID,True
+2020,Go First,june,27.0,6,2020-06-01,COVID,True
+2020,Indigo,june,192.0,6,2020-06-01,COVID,True
+2020,Spice Jet,june,12.0,6,2020-06-01,COVID,True
+2020,Vistara,june,233.0,6,2020-06-01,COVID,True
+2021,Air Asia,june,18.0,6,2021-06-01,COVID,True
+2021,Air India,june,260.0,6,2021-06-01,COVID,True
+2021,Go First,june,2.0,6,2021-06-01,COVID,True
+2021,Indigo,june,303.0,6,2021-06-01,COVID,True
+2021,Spice Jet,june,39.0,6,2021-06-01,COVID,True
+2021,Vistara,june,32.0,6,2021-06-01,COVID,True
+2022,Air Asia,june,11.0,6,2022-06-01,Post-COVID,True
+2022,Air India,june,12.0,6,2022-06-01,Post-COVID,True
+2022,Alliance Air,june,56.0,6,2022-06-01,Post-COVID,True
+2022,Go First,june,9.0,6,2022-06-01,Post-COVID,True
+2022,Indigo,june,294.0,6,2022-06-01,Post-COVID,True
+2022,Spice Jet,june,71.0,6,2022-06-01,Post-COVID,True
+2022,Vistara,june,20.0,6,2022-06-01,Post-COVID,True
+2023,Air Asia,june,2.0,6,2023-06-01,Post-COVID,True
+2023,Air India,june,125.0,6,2023-06-01,Post-COVID,True
+2023,Akasa Air,june,0.0,6,2023-06-01,Post-COVID,True
+2023,Alliance Air,june,54.0,6,2023-06-01,Post-COVID,True
+2023,Go First,june,0.0,6,2023-06-01,Post-COVID,True
+2023,Indigo,june,212.0,6,2023-06-01,Post-COVID,True
+2023,Spice Jet,june,18.0,6,2023-06-01,Post-COVID,True
+2023,Vistara,june,2.0,6,2023-06-01,Post-COVID,True
+2017,Air Asia,july,7.0,7,2017-07-01,Pre-COVID,False
+2017,Go First,july,24.0,7,2017-07-01,Pre-COVID,False
+2017,Indigo,july,117.0,7,2017-07-01,Pre-COVID,False
+2017,Jetlite,july,8.0,7,2017-07-01,Pre-COVID,False
+2017,Spice Jet,july,42.0,7,2017-07-01,Pre-COVID,False
+2017,Jet Airways,july,34.0,7,2017-07-01,Pre-COVID,False
+2017,Vistara,july,20.0,7,2017-07-01,Pre-COVID,False
+2017,Air India,july,156.0,7,2017-07-01,Pre-COVID,False
+2018,Air India,july,306.0,7,2018-07-01,Pre-COVID,False
+2018,Air Asia,july,10.0,7,2018-07-01,Pre-COVID,False
+2018,Go First,july,134.0,7,2018-07-01,Pre-COVID,False
+2018,Indigo,july,30.0,7,2018-07-01,Pre-COVID,False
+2018,Jet Airways,july,24.0,7,2018-07-01,Pre-COVID,False
+2018,Jetlite,july,16.0,7,2018-07-01,Pre-COVID,False
+2018,Spice Jet,july,40.0,7,2018-07-01,Pre-COVID,False
+2018,Vistara,july,4.0,7,2018-07-01,Pre-COVID,False
+2019,Air India,july,490.0,7,2019-07-01,Pre-COVID,False
+2019,Air Asia,july,12.0,7,2019-07-01,Pre-COVID,False
+2019,Go First,july,38.0,7,2019-07-01,Pre-COVID,False
+2019,Indigo,july,536.0,7,2019-07-01,Pre-COVID,False
+2019,Spice Jet,july,242.0,7,2019-07-01,Pre-COVID,False
+2019,Vistara,july,68.0,7,2019-07-01,Pre-COVID,False
+2020,Air Asia,july,137.0,7,2020-07-01,COVID,False
+2020,Air India,july,543.0,7,2020-07-01,COVID,False
+2020,Go First,july,2.0,7,2020-07-01,COVID,False
+2020,Indigo,july,253.0,7,2020-07-01,COVID,False
+2020,Spice Jet,july,26.0,7,2020-07-01,COVID,False
+2020,Vistara,july,283.0,7,2020-07-01,COVID,False
+2021,Air Asia,july,10.0,7,2021-07-01,COVID,False
+2021,Air India,july,140.0,7,2021-07-01,COVID,False
+2021,Go First,july,2.0,7,2021-07-01,COVID,False
+2021,Indigo,july,218.0,7,2021-07-01,COVID,False
+2021,Spice Jet,july,101.0,7,2021-07-01,COVID,False
+2021,Vistara,july,17.0,7,2021-07-01,COVID,False
+2022,Air Asia,july,0.0,7,2022-07-01,Post-COVID,False
+2022,Air India,july,86.0,7,2022-07-01,Post-COVID,False
+2022,Alliance Air,july,33.0,7,2022-07-01,Post-COVID,False
+2022,Go First,july,19.0,7,2022-07-01,Post-COVID,False
+2022,Indigo,july,677.0,7,2022-07-01,Post-COVID,False
+2022,Spice Jet,july,16.0,7,2022-07-01,Post-COVID,False
+2022,Vistara,july,14.0,7,2022-07-01,Post-COVID,False
+2017,Air Asia,august,0.0,8,2017-08-01,Pre-COVID,False
+2017,Go First,august,16.0,8,2017-08-01,Pre-COVID,False
+2017,Indigo,august,87.0,8,2017-08-01,Pre-COVID,False
+2017,Jetlite,august,13.0,8,2017-08-01,Pre-COVID,False
+2017,Spice Jet,august,56.0,8,2017-08-01,Pre-COVID,False
+2017,Jet Airways,august,57.0,8,2017-08-01,Pre-COVID,False
+2017,Vistara,august,3.0,8,2017-08-01,Pre-COVID,False
+2017,Air India,august,169.0,8,2017-08-01,Pre-COVID,False
+2018,Air India,august,348.0,8,2018-08-01,Pre-COVID,False
+2018,Air Asia,august,22.0,8,2018-08-01,Pre-COVID,False
+2018,Go First,august,20.0,8,2018-08-01,Pre-COVID,False
+2018,Indigo,august,889.0,8,2018-08-01,Pre-COVID,False
+2018,Jet Airways,august,91.0,8,2018-08-01,Pre-COVID,False
+2018,Jetlite,august,33.0,8,2018-08-01,Pre-COVID,False
+2018,Spice Jet,august,54.0,8,2018-08-01,Pre-COVID,False
+2018,Vistara,august,14.0,8,2018-08-01,Pre-COVID,False
+2019,Air India,august,453.0,8,2019-08-01,Pre-COVID,False
+2019,Air Asia,august,22.0,8,2019-08-01,Pre-COVID,False
+2019,Go First,august,76.0,8,2019-08-01,Pre-COVID,False
+2019,Indigo,august,361.0,8,2019-08-01,Pre-COVID,False
+2019,Spice Jet,august,91.0,8,2019-08-01,Pre-COVID,False
+2019,Vistara,august,24.0,8,2019-08-01,Pre-COVID,False
+2020,Air Asia,august,6.0,8,2020-08-01,COVID,False
+2020,Air India,august,556.0,8,2020-08-01,COVID,False
+2020,Go First,august,0.0,8,2020-08-01,COVID,False
+2020,Indigo,august,196.0,8,2020-08-01,COVID,False
+2020,Spice Jet,august,99.0,8,2020-08-01,COVID,False
+2020,Vistara,august,226.0,8,2020-08-01,COVID,False
+2021,Air Asia,august,3.0,8,2021-08-01,COVID,False
+2021,Air India,august,189.0,8,2021-08-01,COVID,False
+2021,Go First,august,0.0,8,2021-08-01,COVID,False
+2021,Indigo,august,168.0,8,2021-08-01,COVID,False
+2021,Spice Jet,august,42.0,8,2021-08-01,COVID,False
+2021,Vistara,august,18.0,8,2021-08-01,COVID,False
+2022,Air Asia,august,0.0,8,2022-08-01,Post-COVID,False
+2022,Air India,august,67.0,8,2022-08-01,Post-COVID,False
+2022,Akasa Air,august,0.0,8,2022-08-01,Post-COVID,False
+2022,Alliance Air,august,33.0,8,2022-08-01,Post-COVID,False
+2022,Go First,august,1.0,8,2022-08-01,Post-COVID,False
+2022,Indigo,august,574.0,8,2022-08-01,Post-COVID,False
+2022,Spice Jet,august,23.0,8,2022-08-01,Post-COVID,False
+2022,Vistara,august,1.0,8,2022-08-01,Post-COVID,False
+2017,Air Asia,september,0.0,9,2017-09-01,Pre-COVID,False
+2017,Go First,september,31.0,9,2017-09-01,Pre-COVID,False
+2017,Indigo,september,84.0,9,2017-09-01,Pre-COVID,False
+2017,Jetlite,september,37.0,9,2017-09-01,Pre-COVID,False
+2017,Spice Jet,september,57.0,9,2017-09-01,Pre-COVID,False
+2017,Jet Airways,september,182.0,9,2017-09-01,Pre-COVID,False
+2017,Vistara,september,7.0,9,2017-09-01,Pre-COVID,False
+2017,Air India,september,136.0,9,2017-09-01,Pre-COVID,False
+2018,Air India,september,193.0,9,2018-09-01,Pre-COVID,False
+2018,Air Asia,september,25.0,9,2018-09-01,Pre-COVID,False
+2018,Go First,september,17.0,9,2018-09-01,Pre-COVID,False
+2018,Indigo,september,82.0,9,2018-09-01,Pre-COVID,False
+2018,Jet Airways,september,29.0,9,2018-09-01,Pre-COVID,False
+2018,Jetlite,september,22.0,9,2018-09-01,Pre-COVID,False
+2018,Spice Jet,september,43.0,9,2018-09-01,Pre-COVID,False
+2018,Vistara,september,2.0,9,2018-09-01,Pre-COVID,False
+2019,Air India,september,310.0,9,2019-09-01,Pre-COVID,False
+2019,Air Asia,september,0.0,9,2019-09-01,Pre-COVID,False
+2019,Go First,september,10.0,9,2019-09-01,Pre-COVID,False
+2019,Indigo,september,208.0,9,2019-09-01,Pre-COVID,False
+2019,Spice Jet,september,65.0,9,2019-09-01,Pre-COVID,False
+2019,Vistara,september,13.0,9,2019-09-01,Pre-COVID,False
+2020,Air Asia,september,3.0,9,2020-09-01,COVID,False
+2020,Air India,september,602.0,9,2020-09-01,COVID,False
+2020,Go First,september,2.0,9,2020-09-01,COVID,False
+2020,Indigo,september,249.0,9,2020-09-01,COVID,False
+2020,Spice Jet,september,79.0,9,2020-09-01,COVID,False
+2020,Vistara,september,26.0,9,2020-09-01,COVID,False
+2021,Air Asia,september,0.0,9,2021-09-01,COVID,False
+2021,Air India,september,196.0,9,2021-09-01,COVID,False
+2021,Go First,september,1.0,9,2021-09-01,COVID,False
+2021,Indigo,september,236.0,9,2021-09-01,COVID,False
+2021,Spice Jet,september,30.0,9,2021-09-01,COVID,False
+2021,Vistara,september,16.0,9,2021-09-01,COVID,False
+2022,Air Asia,september,2.0,9,2022-09-01,Post-COVID,False
+2022,Air India,september,18.0,9,2022-09-01,Post-COVID,False
+2022,Akasa Air,september,10.0,9,2022-09-01,Post-COVID,False
+2022,Alliance Air,september,112.0,9,2022-09-01,Post-COVID,False
+2022,Go First,september,0.0,9,2022-09-01,Post-COVID,False
+2022,Indigo,september,376.0,9,2022-09-01,Post-COVID,False
+2022,Spice Jet,september,17.0,9,2022-09-01,Post-COVID,False
+2022,Vistara,september,7.0,9,2022-09-01,Post-COVID,False
+2017,Air Asia,october,0.0,10,2017-10-01,Pre-COVID,False
+2017,Go First,october,4.0,10,2017-10-01,Pre-COVID,False
+2017,Indigo,october,67.0,10,2017-10-01,Pre-COVID,False
+2017,Jetlite,october,20.0,10,2017-10-01,Pre-COVID,False
+2017,Spice Jet,october,35.0,10,2017-10-01,Pre-COVID,False
+2017,Jet Airways,october,36.0,10,2017-10-01,Pre-COVID,False
+2017,Vistara,october,14.0,10,2017-10-01,Pre-COVID,False
+2017,Air India,october,144.0,10,2017-10-01,Pre-COVID,False
+2018,Air India,october,480.0,10,2018-10-01,Pre-COVID,False
+2018,Air Asia,october,17.0,10,2018-10-01,Pre-COVID,False
+2018,Go First,october,0.0,10,2018-10-01,Pre-COVID,False
+2018,Indigo,october,77.0,10,2018-10-01,Pre-COVID,False
+2018,Jet Airways,october,20.0,10,2018-10-01,Pre-COVID,False
+2018,Jetlite,october,2.0,10,2018-10-01,Pre-COVID,False
+2018,Spice Jet,october,47.0,10,2018-10-01,Pre-COVID,False
+2018,Vistara,october,8.0,10,2018-10-01,Pre-COVID,False
+2019,Air India,october,550.0,10,2019-10-01,Pre-COVID,False
+2019,Air Asia,october,0.0,10,2019-10-01,Pre-COVID,False
+2019,Go First,october,33.0,10,2019-10-01,Pre-COVID,False
+2019,Indigo,october,119.0,10,2019-10-01,Pre-COVID,False
+2019,Spice Jet,october,87.0,10,2019-10-01,Pre-COVID,False
+2019,Vistara,october,16.0,10,2019-10-01,Pre-COVID,False
+2020,Air Asia,october,8.0,10,2020-10-01,COVID,False
+2020,Air India,october,782.0,10,2020-10-01,COVID,False
+2020,Go First,october,0.0,10,2020-10-01,COVID,False
+2020,Indigo,october,377.0,10,2020-10-01,COVID,False
+2020,Spice Jet,october,69.0,10,2020-10-01,COVID,False
+2020,Vistara,october,8.0,10,2020-10-01,COVID,False
+2021,Air Asia,october,3.0,10,2021-10-01,COVID,False
+2021,Air India,october,17.0,10,2021-10-01,COVID,False
+2021,Alliance Air,october,46.0,10,2021-10-01,COVID,False
+2021,Go First,october,0.0,10,2021-10-01,COVID,False
+2021,Indigo,october,153.0,10,2021-10-01,COVID,False
+2021,Spice Jet,october,58.0,10,2021-10-01,COVID,False
+2021,Vistara,october,77.0,10,2021-10-01,COVID,False
+2022,Air Asia,october,0.0,10,2022-10-01,Post-COVID,False
+2022,Air India,october,10.0,10,2022-10-01,Post-COVID,False
+2022,Alliance Air,october,33.0,10,2022-10-01,Post-COVID,False
+2022,Go First,october,3.0,10,2022-10-01,Post-COVID,False
+2022,Indigo,october,123.0,10,2022-10-01,Post-COVID,False
+2022,Spice Jet,october,23.0,10,2022-10-01,Post-COVID,False
+2022,Vistara,october,4.0,10,2022-10-01,Post-COVID,False
+2017,Air Asia,november,0.0,11,2017-11-01,Pre-COVID,False
+2017,Go First,november,12.0,11,2017-11-01,Pre-COVID,False
+2017,Indigo,november,39.0,11,2017-11-01,Pre-COVID,False
+2017,Jetlite,november,34.0,11,2017-11-01,Pre-COVID,False
+2017,Spice Jet,november,57.0,11,2017-11-01,Pre-COVID,False
+2017,Jet Airways,november,60.0,11,2017-11-01,Pre-COVID,False
+2017,Vistara,november,10.0,11,2017-11-01,Pre-COVID,False
+2017,Air India,november,104.0,11,2017-11-01,Pre-COVID,False
+2018,Air India,november,303.0,11,2018-11-01,Pre-COVID,False
+2018,Air Asia,november,24.0,11,2018-11-01,Pre-COVID,False
+2018,Go First,november,10.0,11,2018-11-01,Pre-COVID,False
+2018,Indigo,november,253.0,11,2018-11-01,Pre-COVID,False
+2018,Jet Airways,november,71.0,11,2018-11-01,Pre-COVID,False
+2018,Jetlite,november,10.0,11,2018-11-01,Pre-COVID,False
+2018,Spice Jet,november,83.0,11,2018-11-01,Pre-COVID,False
+2018,Vistara,november,5.0,11,2018-11-01,Pre-COVID,False
+2019,Air India,november,442.0,11,2019-11-01,Pre-COVID,False
+2019,Air Asia,november,29.0,11,2019-11-01,Pre-COVID,False
+2019,Go First,november,184.0,11,2019-11-01,Pre-COVID,False
+2019,Indigo,november,442.0,11,2019-11-01,Pre-COVID,False
+2019,Spice Jet,november,248.0,11,2019-11-01,Pre-COVID,False
+2019,Vistara,november,35.0,11,2019-11-01,Pre-COVID,False
+2020,Air Asia,november,22.0,11,2020-11-01,COVID,False
+2020,Air India,november,170.0,11,2020-11-01,COVID,False
+2020,Go First,november,0.0,11,2020-11-01,COVID,False
+2020,Indigo,november,350.0,11,2020-11-01,COVID,False
+2020,Spice Jet,november,90.0,11,2020-11-01,COVID,False
+2020,Vistara,november,16.0,11,2020-11-01,COVID,False
+2021,Air Asia,november,11.0,11,2021-11-01,COVID,False
+2021,Air India,november,6.0,11,2021-11-01,COVID,False
+2021,Alliance Air,november,56.0,11,2021-11-01,COVID,False
+2021,Go First,november,3.0,11,2021-11-01,COVID,False
+2021,Indigo,november,243.0,11,2021-11-01,COVID,False
+2021,Spice Jet,november,55.0,11,2021-11-01,COVID,False
+2021,Vistara,november,46.0,11,2021-11-01,COVID,False
+2022,Air Asia,november,0.0,11,2022-11-01,Post-COVID,False
+2022,Air India,november,16.0,11,2022-11-01,Post-COVID,False
+2022,Akasa Air,november,0.0,11,2022-11-01,Post-COVID,False
+2022,Alliance Air,november,0.0,11,2022-11-01,Post-COVID,False
+2022,Go First,november,1.0,11,2022-11-01,Post-COVID,False
+2022,Indigo,november,115.0,11,2022-11-01,Post-COVID,False
+2022,Spice Jet,november,10.0,11,2022-11-01,Post-COVID,False
+2022,Vistara,november,0.0,11,2022-11-01,Post-COVID,False
+2017,Air Asia,december,0.0,12,2017-12-01,Pre-COVID,False
+2017,Go First,december,58.0,12,2017-12-01,Pre-COVID,False
+2017,Indigo,december,185.0,12,2017-12-01,Pre-COVID,False
+2017,Jetlite,december,30.0,12,2017-12-01,Pre-COVID,False
+2017,Spice Jet,december,85.0,12,2017-12-01,Pre-COVID,False
+2017,Jet Airways,december,85.0,12,2017-12-01,Pre-COVID,False
+2017,Vistara,december,16.0,12,2017-12-01,Pre-COVID,False
+2017,Air India,december,172.0,12,2017-12-01,Pre-COVID,False
+2018,Air India,december,287.0,12,2018-12-01,Pre-COVID,False
+2018,Air Asia,december,4.0,12,2018-12-01,Pre-COVID,False
+2018,Go First,december,3.0,12,2018-12-01,Pre-COVID,False
+2018,Indigo,december,168.0,12,2018-12-01,Pre-COVID,False
+2018,Jet Airways,december,31.0,12,2018-12-01,Pre-COVID,False
+2018,Jetlite,december,8.0,12,2018-12-01,Pre-COVID,False
+2018,Spice Jet,december,90.0,12,2018-12-01,Pre-COVID,False
+2018,Vistara,december,0.0,12,2018-12-01,Pre-COVID,False
+2019,Air India,december,456.0,12,2019-12-01,Pre-COVID,False
+2019,Air Asia,december,65.0,12,2019-12-01,Pre-COVID,False
+2019,Go First,december,233.0,12,2019-12-01,Pre-COVID,False
+2019,Indigo,december,880.0,12,2019-12-01,Pre-COVID,False
+2019,Spice Jet,december,257.0,12,2019-12-01,Pre-COVID,False
+2019,Vistara,december,63.0,12,2019-12-01,Pre-COVID,False
+2020,Air Asia,december,20.0,12,2020-12-01,COVID,False
+2020,Air India,december,97.0,12,2020-12-01,COVID,False
+2020,Go First,december,25.0,12,2020-12-01,COVID,False
+2020,Indigo,december,439.0,12,2020-12-01,COVID,False
+2020,Spice Jet,december,139.0,12,2020-12-01,COVID,False
+2020,Vistara,december,66.0,12,2020-12-01,COVID,False
+2021,Air Asia,december,10.0,12,2021-12-01,COVID,False
+2021,Air India,december,12.0,12,2021-12-01,COVID,False
+2021,Alliance Air,december,33.0,12,2021-12-01,COVID,False
+2021,Go First,december,0.0,12,2021-12-01,COVID,False
+2021,Indigo,december,106.0,12,2021-12-01,COVID,False
+2021,Spice Jet,december,75.0,12,2021-12-01,COVID,False
+2021,Vistara,december,5.0,12,2021-12-01,COVID,False
+2022,Air Asia,december,2.0,12,2022-12-01,Post-COVID,False
+2022,Air India,december,12.0,12,2022-12-01,Post-COVID,False
+2022,Akasa Air,december,4.0,12,2022-12-01,Post-COVID,False
+2022,Alliance Air,december,109.0,12,2022-12-01,Post-COVID,False
+2022,Go First,december,1.0,12,2022-12-01,Post-COVID,False
+2022,Indigo,december,534.0,12,2022-12-01,Post-COVID,False
+2022,Spice Jet,december,20.0,12,2022-12-01,Post-COVID,False
+2022,Vistara,december,4.0,12,2022-12-01,Post-COVID,False
